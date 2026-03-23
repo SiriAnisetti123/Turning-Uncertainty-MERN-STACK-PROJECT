@@ -1,0 +1,125 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #011855,  #011855,  #011855);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Title */
+
+.dashboard-title {
+  font-size: 44px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.dashboard-subtitle {
+  margin-top: 12px;
+  color: rgba(255,255,255,0.85);
+  font-size: 18px;
+}
+
+/* Grid Layout */
+.dashboard-grid{
+margin-top:60px;
+display:grid;
+grid-template-columns:repeat(5,180px);
+justify-content:center;
+gap:25px;
+}
+
+/* First Row */
+.dashboard-card:nth-child(1){
+grid-column:1 / span 2;
+}
+
+.dashboard-card:nth-child(2){
+grid-column:3 / span 2;
+}
+
+.dashboard-card:nth-child(3){
+grid-column:5 / span 2;
+}
+
+
+/* Second Row */
+.dashboard-card:nth-child(4){
+grid-column:2 / span 2;
+}
+
+.dashboard-card:nth-child(5){
+grid-column:4 / span 2;
+}
+
+/* Card */
+
+.dashboard-card{
+width:300px;
+height:220px;
+background:rgba(255,255,255,0.9);
+border-radius:16px;
+padding:20px;
+color:#1e293b;
+cursor:pointer;
+border:1px solid rgba(255,255,255,0.3);
+transition:all 0.3s ease;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+/* Icon */
+
+.card-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+/* Card Title */
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Card Description */
+
+.card-desc {
+  font-size: 14px;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* Hover Effect */
+
+.dashboard-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  background: white;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

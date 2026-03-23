@@ -1,0 +1,97 @@
+.result-page{
+min-height:100vh;
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+}
+
+.result-card{
+background:white;
+width:900px;
+padding:50px;
+border-radius:16px;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+text-align:center;
+color:#000;   /* ensures text inside card is black */
+}
+
+.result-desc{
+font-size:24px;
+margin-top:15px;
+color:#333;
+}
+
+/* STREAM NAME (Diploma / MPC / BiPC etc) */
+.stream-title{
+font-size:42px;
+color:#000 !important;   /* force black color */
+text-align:center;
+margin-top:15px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+/* CONFIDENCE TEXT */
+.confidence{
+font-size:20px;
+color:#333;
+margin-bottom:20px;
+}
+
+/* CHART AREA */
+.chart-area{
+display:flex;
+justify-content:center;
+margin:20px 0;
+}
+
+/* SKILLS + ROADMAP GRID */
+.info-grid{
+display:flex;
+gap:40px;
+text-align:left;
+margin-top:20px;
+}
+
+.info-grid ul{
+margin-top:10px;
+padding-left:20px;
+color:#333;
+}
+
+/* BUTTONS */
+
+.details-btn{
+margin-top:60px;
+padding:12px 28px;
+background:#1e4fb5;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+margin-right:30px;
+}
+
+.details-btn:hover{
+background:#173d8f;
+}
+
+.dashboard-btn{
+margin-top:60px;
+padding:12px 28px;
+background:#1e4fb5;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.dashboard-btn:hover{
+background:#173d8f;
+}

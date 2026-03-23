@@ -1,0 +1,85 @@
+/* AFTER 10 STREAMS PAGE */
+
+.after10-container{
+min-height:100vh;
+background:linear-gradient(135deg,#ffffff,#ffffff,#ffffff);
+color:rgb(78, 8, 191);
+text-align:center;
+padding:80px 20px;
+}
+
+.after10-subtitle{
+color:rgba(37, 27, 27, 0.85);
+margin-bottom:50px;
+font-size:18px;
+}
+
+.after10-row{
+display:flex;
+justify-content:center;
+gap:35px;
+margin-bottom:35px;
+flex-wrap:wrap;
+}
+
+.after10-row-bottom{
+display:flex;
+justify-content:center;
+gap:35px;
+margin-bottom:35px;
+flex-wrap:wrap;
+}
+
+.after10-card{
+background:rgba(2, 5, 99, 0.853);
+backdrop-filter:blur(18px);
+padding:30px;
+width:260px;
+border-radius:18px;
+border:1px solid rgba(255, 255, 255, 0.2);
+box-shadow:0 20px 40px rgba(0,0,0,0.25);
+color:#ffffff;
+text-align:center;
+cursor:pointer;
+transition:all 0.35s ease;
+}
+
+.after10-card:hover{
+transform:translateY(-10px) scale(1.03);
+background:rgba(20, 161, 171, 0.853);
+box-shadow:0 25px 50px rgba(0,0,0,0.35);
+}
+
+.after10-card h2{
+margin-bottom:12px;
+font-size:22px;
+font-weight:600;
+}
+
+.after10-card p{
+font-size:14px;
+color:rgba(255, 255, 255, 0.9);
+line-height:1.5;
+}
+
+.after10-quiz-section{
+margin-top:60px;
+}
+
+.after10-start-btn{
+padding:18px 55px;
+font-size:18px;
+background:linear-gradient(135deg,#60a5fa,#2563eb);
+border:none;
+border-radius:12px;
+color:rgb(229, 237, 237);
+cursor:pointer;
+font-weight:600;
+box-shadow:0 15px 30px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.after10-start-btn:hover{
+transform:translateY(-3px);
+background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+}
